@@ -1,2 +1,2 @@
-Welcome to the saponification wiki!
-Saponification is a process that involves the conversion of fat, oil, or lipid, into soap and alcohol by the action of aqueous alkali (e.g. NaOH).[1][2] Soaps are salts of fatty acids, which in turn are carboxylic acids with long carbon chains. A typical soap is sodium oleate.
+
+**Saponification** is a process that involves the conversion of fat, oil, or lipid, into soap and alcohol by the action of aqueous alkali (e.g. NaOH).[1][2] Soaps are salts of fatty acids, which in turn are carboxylic acids with long carbon chains. A typical soap is sodium oleate.
