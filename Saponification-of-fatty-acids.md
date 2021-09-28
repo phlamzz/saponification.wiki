@@ -1,0 +1,2 @@
+
+The reaction of fatty acids with base is the other main method of saponification. In this case, the reaction involves neutralization of the carboxylic acid. The neutralization method is used to produce industrial soaps such as those derived from magnesium, the transition metals, and aluminium. This method is ideal for producing soaps that are derived from a single fatty acid, which leads to soaps with predictable physical properties, as required by many engineering applications.
