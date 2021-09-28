@@ -10,11 +10,11 @@ Mechanism of base hydrolysis
 Main article: Ester
 The hydroxide anion of the salt reacts with the carbonyl group of the ester. The immediate product is called an orthoester.
 
-**Saponification part I**
+![Saponification part 1](https://en.wikipedia.org/wiki/File:Verseifungsreaktion_1.svg)
 Expulsion of the alkoxide generates a carboxylic acid:
 
-**Saponification part II**
+![Saponification part II](https://en.wikipedia.org/wiki/File:Verseifungsreaktion_2.svg)
 The alkoxide ion is a strong base so that the proton is transferred from the carboxylic acid to the alkoxide ion creating an alcohol:
 
-**saponification part III**
+![saponification part III](https://en.wikipedia.org/wiki/File:Verseifungsreaktion_3.svg)
 In a classic laboratory procedure, the triglyceride trimyristin is obtained by extracting it from nutmeg with diethyl ether. Saponification to the soap sodium myristate takes place using NaOH in water. Treating the soap with hydrochloric acid gives myristic acid.[4]
