@@ -1,0 +1,1 @@
+The text content of this site was lovingly borrowed from the Wikipedia article on Saponification on 09 September 2021 under the Creative Commons Attribution-ShareAlike License. Licensing terms of content from other sources (photos, etc.) is noted along with each respective resource.
